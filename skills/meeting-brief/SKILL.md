@@ -25,7 +25,7 @@ If LightRay's tools are not available, ask the user to connect LightRay on the p
 
 If every company is already in the user's reports, skip this step. Otherwise, in one message, list the meetings in time order with their companies, mark each company already in the user's reports "in your LightRay reports", and end with these words:
 
-> Each new company uses one of your LightRay reports. A new report takes about 12 minutes. Which should I check?
+> Each new company uses one of your LightRay reports. Which should I check?
 
 Call `check_company` (`name`, and `place` when known) only for the companies the user picks in their reply. Any other new company, one the report suggests or one the user mentions later, is asked about first in the same way.
 
