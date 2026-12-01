@@ -18,9 +18,9 @@ Each company new to you uses one of your LightRay reports, and Claude asks befor
 
 On a Team or Enterprise plan, an owner adds LightRay for the organization first. Each person then connects it with their own email.
 
-## Your free reports
+## Pricing
 
-Each email address you sign in with has three free reports. Checking the same company again doesn't count, and neither does a report that fails on LightRay's side. After your three free reports, LightRay quotes a price for more, for you or your firm. Write to hello@lightray.ai.
+Your first company is free. Then Platinum, for 30 days (USD 19 / EUR 23 / GBP 15 for 3 companies; INR 999 for 2 companies; 50+ companies by invoice via hello@lightray.ai).
 
 ## What it runs, sends and fetches
 
