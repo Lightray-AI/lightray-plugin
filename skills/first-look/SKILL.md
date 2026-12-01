@@ -23,11 +23,11 @@ If LightRay's tools are not available, ask the user to connect LightRay on the p
 
 For one company, ask in these words, with its name and place:
 
-> Check {Company name, City}? It uses one of your LightRay reports, and a new report takes about 12 minutes.
+> Check {Company name, City}? It uses one of your LightRay reports.
 
 For several, list them and end with:
 
-> Each new company uses one of your LightRay reports. A new report takes about 12 minutes. Which should I check?
+> Each new company uses one of your LightRay reports. Which should I check?
 
 Call `check_company` (`name`, and `place` when known) only for a company the user says yes to. Any other new company, one the report suggests or one the user mentions later, is asked about first in the same way. If no one can reply, as in a scheduled run, start a report only when the request itself names that company.
 
